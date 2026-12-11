@@ -1,0 +1,117 @@
+{
+ "source": "DOC-10, DOC-11",
+ "summary": "Tramontane Group is an AI company with three activities. Group consolidated revenue was EUR 1,000 million in 2025 and EUR 780 million in 2024 (unaudited).",
+ "activities": [
+  {
+   "name": "Models and platform",
+   "text": "Atlas models licensed to enterprise and public customers. Intellectual property sits in Tramontane IP SAS.",
+   "sources": [
+    {
+     "doc": "DOC-10",
+     "page": 2
+    },
+    {
+     "doc": "DOC-01",
+     "page": 3
+    }
+   ],
+   "entities": [
+    "LABS",
+    "SGP",
+    "USI"
+   ]
+  },
+  {
+   "name": "Deployment",
+   "text": "Customer-specific fine-tuning, integration and partner sales by local teams in Singapore, the United States and the United Kingdom.",
+   "sources": [
+    {
+     "doc": "DOC-10",
+     "page": 2
+    },
+    {
+     "doc": "DOC-08",
+     "page": 1
+    }
+   ],
+   "entities": [
+    "SGP",
+    "USI",
+    "UKS"
+   ]
+  },
+  {
+   "name": "Compute",
+   "text": "Capacity used internally (about 65 percent) and rented to third parties (about 35 percent) through Tramontane Compute SAS.",
+   "sources": [
+    {
+     "doc": "DOC-09",
+     "page": 1
+    }
+   ],
+   "entities": [
+    "CHLD",
+    "DCFR"
+   ]
+  }
+ ],
+ "entityFigures": [
+  {
+   "id": "HOLD",
+   "revenue": 6.3,
+   "ig": 6.3,
+   "op": 0.3,
+   "fte": 32
+  },
+  {
+   "id": "LABS",
+   "revenue": 885.0,
+   "ig": 2.9,
+   "op": 112,
+   "fte": 410
+  },
+  {
+   "id": "RES",
+   "revenue": 7.6,
+   "ig": 7.6,
+   "op": 0.6,
+   "fte": 38
+  },
+  {
+   "id": "UKS",
+   "revenue": 3.6,
+   "ig": 3.6,
+   "op": 0.2,
+   "fte": 22
+  },
+  {
+   "id": "SGP",
+   "revenue": 62.0,
+   "ig": 0.0,
+   "op": 7.0,
+   "fte": 11
+  },
+  {
+   "id": "USI",
+   "revenue": 48.0,
+   "ig": 0.0,
+   "op": 8.0,
+   "fte": 11
+  },
+  {
+   "id": "CHLD",
+   "revenue": 9.1,
+   "ig": 1.2,
+   "op": 1.6,
+   "fte": 30
+  },
+  {
+   "id": "DCFR",
+   "revenue": 24.0,
+   "ig": 24.0,
+   "op": 3.1,
+   "fte": 14
+  }
+ ],
+ "figuresSource": "DOC-11 p.1, EUR millions, unaudited"
+}

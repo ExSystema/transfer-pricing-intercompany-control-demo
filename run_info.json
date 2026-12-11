@@ -1,0 +1,4 @@
+{
+ "date": "11 Dec 2026",
+ "note": "Outputs saved unedited from model sessions that could read only the corpus (or its variant B), the prompts and the schemas: functional analysis and DEMPE review on the documents, a second DEMPE review on a variant of the Munich interview, and a library of licence clauses. Prompts and schemas are published in pipeline/. The chat answers marked pre-run were written with web sources retrieved on 10 and 11 December 2026. Rules for the UK were added from public sources on 11 December 2026. After the runs, the entity short names in the documents and outputs and the document titles were aligned mechanically; nothing else was edited."
+}

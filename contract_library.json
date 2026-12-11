@@ -1,0 +1,48 @@
+{
+  "title": "Template clauses for an intragroup licence of the Atlas IP",
+  "fixed": [
+    {"id": "parties", "title": "Parties and subject", "text": "This licence is made between {licensor} as licensor and {licensee} as licensee. It covers the Atlas model platform, training pipeline, weights and trademarks (the Atlas IP). The licensee uses the Atlas IP to distribute Atlas-based services to customers in {territory}."},
+    {"id": "grant", "title": "Grant of licence", "text": "The licensor grants the licensee an exclusive licence to use the Atlas IP in {territory}. The licence is non-transferable and the licensee may not sublicense it without the written consent of the licensor. The licensee may not use the Atlas IP outside {territory}."},
+    {"id": "support", "title": "Support", "text": "The licensor provides the licensee with the access, documentation and technical support needed to use the Atlas IP in {territory}. The licensee is responsible for the local delivery of Atlas-based services to its customers."},
+    {"id": "term", "title": "Term and governing law", "text": "This licence runs for three years from its start date and may be renewed by written agreement of {licensor} and {licensee}. This licence is governed by the law of France."}
+  ],
+  "choices": [
+    {
+      "id": "royalty",
+      "title": "Royalty basis",
+      "question": "How should the royalty be set and reviewed?",
+      "options": [
+        {"id": "royalty_pct_net_revenue", "label": "Percentage of net revenue", "text": "The licensee pays {licensor} a royalty of {rate} percent of its net revenue from Atlas-based services. The royalty is invoiced quarterly and paid in GBP.", "dempe_note": "A reviewer would look at whether the rate sits within the group policy range of {range_low} to {range_high} percent and whether it reflects what each entity contributes to the development, enhancement, maintenance, protection and exploitation of the asset."},
+        {"id": "royalty_pct_annual_review", "label": "Percentage with annual review against group range", "text": "The licensee pays {licensor} a royalty of {rate} percent of its net revenue from Atlas-based services, invoiced quarterly and paid in GBP. Each year the parties review the rate against the group policy range of {range_low} to {range_high} percent. If the rate falls outside that range, the parties amend it by written agreement.", "dempe_note": "A reviewer would look at whether the annual review is actually performed and documented, and who decides the outcome, as this shows who controls the economic terms of the asset."}
+      ]
+    },
+    {
+      "id": "improvements",
+      "title": "Ownership of improvements",
+      "question": "Who owns improvements to the Atlas IP made by the licensee?",
+      "options": [
+        {"id": "impr_licensee_owns", "label": "Licensee owns improvements", "text": "Improvements to the Atlas IP made by {licensee} belong to {licensee}. {licensor} has no right to use these improvements under this licence.", "dempe_note": "A reviewer would look at whether the licensee has the people and funds to develop, enhance, maintain, protect and exploit these improvements, and whether the licensor still controls the underlying asset."},
+        {"id": "impr_licensor_owns_with_licence", "label": "Licensor owns improvements, licensed to licensee", "text": "Improvements to the Atlas IP made by {licensee} belong to {licensor}. {licensor} grants {licensee} a licence to use these improvements in {territory} under the terms of this licence.", "dempe_note": "A reviewer would look at whether the licensee is paid for the enhancement work it performs, since the licensor would own the result but the licensee would perform part of the development."},
+        {"id": "impr_licensee_owns_licence_back", "label": "Licensee owns improvements, licence-back to licensor", "text": "Improvements to the Atlas IP made by {licensee} belong to {licensee}. {licensee} grants {licensor} a licence to use these improvements, and the terms of that licence are set by written agreement of {licensor} and {licensee}.", "dempe_note": "A reviewer would look at whether the terms of the licence-back reflect the value of the improvements and whether the licensee has real control over their development and protection."}
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Control of development",
+      "question": "Who decides the development roadmap and budget?",
+      "options": [
+        {"id": "control_licensor_committee", "label": "Licensor committee decides, licensee proposes", "text": "A committee of {licensor} decides the development roadmap and budget for the Atlas IP. {licensee} may propose features and priorities for {territory} to the committee.", "dempe_note": "A reviewer would look at who in practice makes the development decisions and who has the capability to assess the risks, as this shows which entity controls development and enhancement."},
+        {"id": "control_licensee_local", "label": "Licensee decides local features and funds them", "text": "{licensee} decides on features specific to {territory} and funds their development. {licensor} remains responsible for the core roadmap and budget of the Atlas IP.", "dempe_note": "A reviewer would look at whether the licensee has the capability to control the risks of local development and who benefits from the features it funds."}
+      ]
+    },
+    {
+      "id": "adjustment",
+      "title": "Price adjustment",
+      "question": "Should the price be adjusted if actual outcomes differ from the projections used?",
+      "options": [
+        {"id": "adj_none", "label": "No adjustment", "text": "The royalty is not adjusted during the term of this licence, whatever the actual results of {licensee}.", "dempe_note": "A reviewer would look at whether the parties could not reasonably foresee the outcomes when setting the rate, and who bears the risk if actual results differ strongly from projections."},
+        {"id": "adj_over_20pct", "label": "Adjustment if outcomes differ by more than 20 percent", "text": "If actual outcomes differ from the projections used to set the royalty by more than 20 percent, either party may request an adjustment of the royalty. The parties then review the royalty together and record the result in writing.", "dempe_note": "A reviewer would look at which projections were used, how the difference is measured and who decides the review, as this shows who bears the outcome risk."}
+      ]
+    }
+  ]
+}

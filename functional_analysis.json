@@ -1,0 +1,1302 @@
+{
+ "generated_from": [
+  "DOC-01",
+  "DOC-02",
+  "DOC-03",
+  "DOC-04",
+  "DOC-05",
+  "DOC-06",
+  "DOC-07",
+  "DOC-08",
+  "DOC-09",
+  "DOC-10",
+  "DOC-11",
+  "DOC-12",
+  "DOC-13",
+  "DOC-14"
+ ],
+ "entities": [
+  {
+   "entity_id": "HOLD",
+   "name": "Tramontane HQ SAS",
+   "characterisation": "Holding company and group service provider (confidence medium)",
+   "functions": [
+    {
+     "function": "Owns the seven subsidiaries",
+     "performed_by": "Tramontane HQ SAS",
+     "sources": [
+      {
+       "doc": "DOC-10",
+       "page": 1
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Finance and treasury services to the seven subsidiaries",
+     "performed_by": "Tramontane HQ SAS (provider)",
+     "sources": [
+      {
+       "doc": "DOC-13",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-HQ-010",
+      "responsible": "Laure Vidal (CFO)"
+     }
+    },
+    {
+     "function": "Group tax services to the seven subsidiaries",
+     "performed_by": "Tramontane HQ SAS (provider)",
+     "sources": [
+      {
+       "doc": "DOC-13",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-HQ-020",
+      "responsible": "Nadia Perrin (Head of Tax)"
+     }
+    },
+    {
+     "function": "Human resources and information technology services to the seven subsidiaries",
+     "performed_by": "Tramontane HQ SAS (provider)",
+     "sources": [
+      {
+       "doc": "DOC-13",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-HQ-030",
+      "responsible": "Samir Haddad (COO)"
+     }
+    },
+    {
+     "function": "Legal services to the seven subsidiaries (no legal cost centre for HQ in the ERP extract)",
+     "performed_by": "Tramontane HQ SAS (provider)",
+     "sources": [
+      {
+       "doc": "DOC-13",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Lends EUR 100 million to Tramontane Compute SAS",
+     "performed_by": "Tramontane HQ SAS (lender)",
+     "sources": [
+      {
+       "doc": "DOC-06",
+       "page": 2
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-HQ-010",
+      "responsible": "Laure Vidal (CFO)"
+     }
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Shares in the seven subsidiaries",
+     "owner_in_contract": "Tramontane HQ SAS",
+     "sources": [
+      {
+       "doc": "DOC-10",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "asset": "Intragroup loan receivable from Tramontane Compute SAS, EUR 100 million",
+     "owner_in_contract": "Tramontane HQ SAS",
+     "sources": [
+      {
+       "doc": "DOC-06",
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Credit risk on the loan to Tramontane Compute SAS",
+     "borne_by_in_contract": "Tramontane HQ SAS as lender",
+     "control_in_practice": "The treasury note says the lower rate reflects the parent's control over the borrower. How HQ exercises that control is not documented",
+     "sources": [
+      {
+       "doc": "DOC-06",
+       "page": 2
+      },
+      {
+       "doc": "DOC-06",
+       "page": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "LABS",
+   "name": "Tramontane IP SAS",
+   "characterisation": "Owner of Atlas IP and principal of the group service providers (confidence medium; practice in Munich differs from contract)",
+   "functions": [
+    {
+     "function": "Atlas core research",
+     "performed_by": "Tramontane IP SAS, Atlas Core Research team",
+     "sources": [
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-FR-100",
+      "responsible": "Dr Paul Marchetti (CTO)"
+     }
+    },
+    {
+     "function": "Product management; prepares the Atlas roadmap with feedback from sales and partner teams",
+     "performed_by": "Tramontane IP SAS, Product Management in Paris",
+     "sources": [
+      {
+       "doc": "DOC-10",
+       "page": 4
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-FR-105",
+      "responsible": "Inès Caron (Chief Product Officer)"
+     }
+    },
+    {
+     "function": "IP and legal",
+     "performed_by": "Tramontane IP SAS, IP and Legal team",
+     "sources": [
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-FR-110",
+      "responsible": "Claire Aumont (Head of Legal)"
+     }
+    },
+    {
+     "function": "Platform engineering",
+     "performed_by": "Tramontane IP SAS, Platform Engineering team",
+     "sources": [
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-FR-130",
+      "responsible": "Julien Roux (VP Engineering)"
+     }
+    },
+    {
+     "function": "Enterprise sales in Europe",
+     "performed_by": "Tramontane IP SAS, Enterprise Sales Europe team",
+     "sources": [
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-FR-140",
+      "responsible": "Maya Lefèvre (VP Sales Europe)"
+     }
+    },
+    {
+     "function": "Decides the Atlas roadmap and licences",
+     "performed_by": "IP Committee in Paris (CEO, CTO, head of legal, head of tax)",
+     "sources": [
+      {
+       "doc": "DOC-10",
+       "page": 4
+      },
+      {
+       "doc": "DOC-03",
+       "page": 4
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Directs the Munich research programme, budget and priorities (contract)",
+     "performed_by": "Tramontane IP SAS as principal",
+     "sources": [
+      {
+       "doc": "DOC-02",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Sets prices, discount limits and contract terms for UK and Ireland, and signs customer and partner contracts",
+     "performed_by": "Tramontane IP SAS as principal; legal team in Paris signs",
+     "sources": [
+      {
+       "doc": "DOC-05",
+       "page": 2
+      },
+      {
+       "doc": "DOC-14",
+       "page": 1
+      },
+      {
+       "doc": "DOC-14",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Licenses Atlas IP to Tramontane Singapore and provides updates and documentation",
+     "performed_by": "Tramontane IP SAS as licensor",
+     "sources": [
+      {
+       "doc": "DOC-01",
+       "page": 3
+      },
+      {
+       "doc": "DOC-01",
+       "page": 5
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Reserves data centre capacity for model training and inference",
+     "performed_by": "Tramontane IP SAS as customer",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 1
+      },
+      {
+       "doc": "DOC-04",
+       "page": 6
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Holds legal ownership of Atlas-2 and leads the cost contribution arrangement",
+     "performed_by": "Tramontane IP SAS",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 1
+      },
+      {
+       "doc": "DOC-03",
+       "page": 4
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Atlas IP: model platform, training pipeline, weights and TRAMONTANE trademarks",
+     "owner_in_contract": "Tramontane IP SAS",
+     "sources": [
+      {
+       "doc": "DOC-01",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "asset": "Atlas-2 (legal ownership)",
+     "owner_in_contract": "Tramontane IP SAS",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "asset": "Results, inventions and know-how created by Research Tramontane GmbH",
+     "owner_in_contract": "Tramontane IP SAS from creation",
+     "sources": [
+      {
+       "doc": "DOC-02",
+       "page": 3
+      }
+     ]
+    },
+    {
+     "asset": "Customer lists, partner lists and related data for UK and Ireland",
+     "owner_in_contract": "Tramontane IP SAS",
+     "sources": [
+      {
+       "doc": "DOC-05",
+       "page": 3
+      }
+     ]
+    },
+    {
+     "asset": "Patents (owner or applicant not documented)",
+     "owner_in_contract": "not documented",
+     "sources": [
+      {
+       "doc": "DOC-07",
+       "page": 2
+      },
+      {
+       "doc": "DOC-02",
+       "page": 3
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Development and funding risk of Atlas",
+     "borne_by_in_contract": "Tramontane IP SAS (the provider bears none)",
+     "control_in_practice": "Munich says its team decides architecture and Paris is informed after the fact. Paris sets the headcount budget",
+     "sources": [
+      {
+       "doc": "DOC-02",
+       "page": 4
+      },
+      {
+       "doc": "DOC-07",
+       "page": 1
+      },
+      {
+       "doc": "DOC-07",
+       "page": 2
+      }
+     ]
+    },
+    {
+     "risk": "Market and credit risk in the UK and Ireland",
+     "borne_by_in_contract": "Tramontane IP SAS (the provider bears none)",
+     "control_in_practice": "Paris sets prices and terms and approves deals above EUR 250,000",
+     "sources": [
+      {
+       "doc": "DOC-05",
+       "page": 4
+      },
+      {
+       "doc": "DOC-14",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "risk": "Under-use of reserved data centre capacity above the 85 percent minimum",
+     "borne_by_in_contract": "Tramontane IP SAS as customer",
+     "control_in_practice": "not documented",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 5
+      },
+      {
+       "doc": "DOC-09",
+       "page": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "RES",
+   "name": "Research Tramontane GmbH",
+   "characterisation": "Contract R&D provider on cost plus per contract; practice suggests more (confidence low)",
+   "functions": [
+    {
+     "function": "Work on Atlas architecture",
+     "performed_by": "Research Tramontane GmbH, Model Architecture Team",
+     "sources": [
+      {
+       "doc": "DOC-07",
+       "page": 1
+      },
+      {
+       "doc": "DOC-02",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-DE-210",
+      "responsible": "Dr Lena Vogt (Head of Research)"
+     }
+    },
+    {
+     "function": "Work on the Atlas training pipeline",
+     "performed_by": "Research Tramontane GmbH, Training Pipeline Team",
+     "sources": [
+      {
+       "doc": "DOC-07",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-DE-220",
+      "responsible": "Jonas Keller (Engineering Lead)"
+     }
+    },
+    {
+     "function": "Decides in practice what is built: proposes and chooses architecture changes and runs experiments",
+     "performed_by": "Research Tramontane GmbH (Head of Research and team)",
+     "sources": [
+      {
+       "doc": "DOC-07",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-DE-210",
+      "responsible": "Dr Lena Vogt (Head of Research)"
+     }
+    },
+    {
+     "function": "Stops failing research lines and informs Paris at the monthly review",
+     "performed_by": "Head of Research with team leads",
+     "sources": [
+      {
+       "doc": "DOC-07",
+       "page": 3
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-DE-210",
+      "responsible": "Dr Lena Vogt (Head of Research)"
+     }
+    },
+    {
+     "function": "Named inventors on patents filed last year (two senior researchers)",
+     "performed_by": "Research Tramontane GmbH staff",
+     "sources": [
+      {
+       "doc": "DOC-07",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Results, inventions and know-how from the services",
+     "owner_in_contract": "Tramontane IP SAS from creation; Provider assigns all rights",
+     "sources": [
+      {
+       "doc": "DOC-02",
+       "page": 3
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Development risk and funding risk",
+     "borne_by_in_contract": "Tramontane IP SAS (Provider bears none)",
+     "control_in_practice": "Team decides and stops research lines. Paris is informed after the fact or at the monthly review",
+     "sources": [
+      {
+       "doc": "DOC-02",
+       "page": 4
+      },
+      {
+       "doc": "DOC-07",
+       "page": 1
+      },
+      {
+       "doc": "DOC-07",
+       "page": 2
+      },
+      {
+       "doc": "DOC-07",
+       "page": 3
+      }
+     ]
+    },
+    {
+     "risk": "Direction of the Atlas architecture",
+     "borne_by_in_contract": "Tramontane IP SAS (Provider has no authority to decide)",
+     "control_in_practice": "Head of Research says her team decides in practice",
+     "sources": [
+      {
+       "doc": "DOC-02",
+       "page": 2
+      },
+      {
+       "doc": "DOC-07",
+       "page": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "UKS",
+   "name": "Tramontane UK Ltd",
+   "characterisation": "Routine sales and partner support provider (confidence high)",
+   "functions": [
+    {
+     "function": "Sales engineering for UK and Ireland",
+     "performed_by": "Tramontane UK Ltd",
+     "sources": [
+      {
+       "doc": "DOC-14",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-UK-810",
+      "responsible": "Rachel Doyle (Sales Engineering Lead)"
+     }
+    },
+    {
+     "function": "Partner management for UK and Ireland",
+     "performed_by": "Tramontane UK Ltd",
+     "sources": [
+      {
+       "doc": "DOC-14",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-UK-820",
+      "responsible": "Oliver Marsh (Head of Partnerships)"
+     }
+    },
+    {
+     "function": "Customer success for the accounts it opens",
+     "performed_by": "Tramontane UK Ltd",
+     "sources": [
+      {
+       "doc": "DOC-14",
+       "page": 1
+      },
+      {
+       "doc": "DOC-05",
+       "page": 1
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Negotiates within limits; Paris signs the contracts",
+     "performed_by": "Tramontane UK Ltd negotiates; legal team in Paris signs",
+     "sources": [
+      {
+       "doc": "DOC-14",
+       "page": 2
+      },
+      {
+       "doc": "DOC-05",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Sends quarterly feedback on the partner programme designed by Product Management in Paris",
+     "performed_by": "Tramontane UK Ltd",
+     "sources": [
+      {
+       "doc": "DOC-14",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "None owned. Customer lists, partner lists and related data",
+     "owner_in_contract": "Tramontane IP SAS",
+     "sources": [
+      {
+       "doc": "DOC-05",
+       "page": 3
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Market risk and credit risk",
+     "borne_by_in_contract": "Tramontane IP SAS (Provider bears none)",
+     "control_in_practice": "Paris sets prices and terms. Deals above EUR 250,000 need Paris approval",
+     "sources": [
+      {
+       "doc": "DOC-05",
+       "page": 4
+      },
+      {
+       "doc": "DOC-14",
+       "page": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "SGP",
+   "name": "Tramontane Singapore Pte Ltd",
+   "characterisation": "Licensed regional distributor with own development of a toolkit and cost-sharing participant (confidence medium)",
+   "functions": [
+    {
+     "function": "Distributes Atlas-based services to customers in Asia-Pacific",
+     "performed_by": "Tramontane Singapore Pte Ltd as licensee",
+     "sources": [
+      {
+       "doc": "DOC-01",
+       "page": 1
+      },
+      {
+       "doc": "DOC-01",
+       "page": 3
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Customer engineering and fine-tuning, sales engineering",
+     "performed_by": "Tramontane Singapore Pte Ltd",
+     "sources": [
+      {
+       "doc": "DOC-08",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-SG-310",
+      "responsible": "Wei Lin Chua (Country Head)"
+     }
+    },
+    {
+     "function": "Built and funded the regional toolkit to deploy Atlas on local infrastructure",
+     "performed_by": "Tramontane Singapore Pte Ltd",
+     "sources": [
+      {
+       "doc": "DOC-08",
+       "page": 1
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-SG-320",
+      "responsible": "Arjun Menon (Engineering Lead)"
+     }
+    },
+    {
+     "function": "Sends roadmap requests to Paris",
+     "performed_by": "Tramontane Singapore Pte Ltd; Paris decides",
+     "sources": [
+      {
+       "doc": "DOC-08",
+       "page": 3
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Participates in and funds Atlas-2 development (15 percent expected share)",
+     "performed_by": "Tramontane Singapore Pte Ltd as CCA participant",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 3
+      },
+      {
+       "doc": "DOC-03",
+       "page": 5
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Exclusive licence to use and sublicense Atlas IP in Asia-Pacific",
+     "owner_in_contract": "Tramontane IP SAS (licensor)",
+     "sources": [
+      {
+       "doc": "DOC-01",
+       "page": 3
+      }
+     ]
+    },
+    {
+     "asset": "Regional toolkit and adaptations created by the licensee",
+     "owner_in_contract": "Tramontane Singapore Pte Ltd (clause 9.2; no licence-back)",
+     "sources": [
+      {
+       "doc": "DOC-01",
+       "page": 9
+      },
+      {
+       "doc": "DOC-08",
+       "page": 2
+      }
+     ]
+    },
+    {
+     "asset": "Licence over its territory for Atlas-2",
+     "owner_in_contract": "Tramontane IP SAS holds legal ownership",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Funding risk of the toolkit (about USD 2.4 million over eighteen months)",
+     "borne_by_in_contract": "Tramontane Singapore Pte Ltd",
+     "control_in_practice": "Singapore funded it from its own budget; Paris has not asked for it",
+     "sources": [
+      {
+       "doc": "DOC-08",
+       "page": 1
+      },
+      {
+       "doc": "DOC-08",
+       "page": 2
+      }
+     ]
+    },
+    {
+     "risk": "Funding of Atlas-2 and buy-in payment",
+     "borne_by_in_contract": "Tramontane Singapore Pte Ltd",
+     "control_in_practice": "Paris decides the roadmap and budget. Singapore sends requests",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 3
+      },
+      {
+       "doc": "DOC-03",
+       "page": 4
+      },
+      {
+       "doc": "DOC-03",
+       "page": 6
+      },
+      {
+       "doc": "DOC-08",
+       "page": 3
+      }
+     ]
+    },
+    {
+     "risk": "Gap between valuation projections and actual outcomes (no price adjustment clause)",
+     "borne_by_in_contract": "Buy-in payers (Tramontane US Inc. and Tramontane Singapore Pte Ltd)",
+     "control_in_practice": "not documented",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 7
+      },
+      {
+       "doc": "DOC-03",
+       "page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "USI",
+   "name": "Tramontane US Inc.",
+   "characterisation": "Sales-focused cost-sharing participant with limited research staff (confidence low; no interview or licence terms)",
+   "functions": [
+    {
+     "function": "Sales and deployment",
+     "performed_by": "Tramontane US Inc.",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 5
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-US-410",
+      "responsible": "Priya Raman (VP Sales)"
+     }
+    },
+    {
+     "function": "Applied research",
+     "performed_by": "Tramontane US Inc.",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 5
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-US-420",
+      "responsible": "Tom Becker (Researcher)"
+     }
+    },
+    {
+     "function": "Participates in and funds Atlas-2 development (25 percent expected share)",
+     "performed_by": "Tramontane US Inc. as CCA participant",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 3
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Licence over its territory for Atlas-2 (terms not documented)",
+     "owner_in_contract": "Tramontane IP SAS holds legal ownership",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Funding of Atlas-2 and buy-in payment",
+     "borne_by_in_contract": "Tramontane US Inc.",
+     "control_in_practice": "Roadmap and budget are decided by the IP Committee in Paris. Participants receive reports",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 3
+      },
+      {
+       "doc": "DOC-03",
+       "page": 4
+      },
+      {
+       "doc": "DOC-03",
+       "page": 6
+      }
+     ]
+    },
+    {
+     "risk": "Gap between valuation projections and actual outcomes (no price adjustment clause)",
+     "borne_by_in_contract": "Buy-in payers (Tramontane US Inc. and Tramontane Singapore Pte Ltd)",
+     "control_in_practice": "not documented",
+     "sources": [
+      {
+       "doc": "DOC-03",
+       "page": 7
+      },
+      {
+       "doc": "DOC-03",
+       "page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "CHLD",
+   "name": "Tramontane Compute SAS",
+   "characterisation": "Compute owner-financier and operator that controls capacity allocation (confidence low; roles not fully documented)",
+   "functions": [
+    {
+     "function": "Construction and engineering for the data centres",
+     "performed_by": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-09",
+       "page": 2
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-CH-510",
+      "responsible": "Mathis Roche (Finance Lead, acting)"
+     }
+    },
+    {
+     "function": "Site operations and maintenance",
+     "performed_by": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-09",
+       "page": 2
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-CH-520",
+      "responsible": "Sofia Lund (Operations Lead)"
+     }
+    },
+    {
+     "function": "Signs capacity contracts with external customers and allocates capacity between group and third-party use",
+     "performed_by": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 7
+      },
+      {
+       "doc": "DOC-09",
+       "page": 1
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Decides capacity investments through the Compute Investment Committee",
+     "performed_by": "Two managers of Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-10",
+       "page": 4
+      },
+      {
+       "doc": "DOC-09",
+       "page": 3
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Borrowed EUR 700 million from banks and funds the data centre entity with equity",
+     "performed_by": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-06",
+       "page": 1
+      },
+      {
+       "doc": "DOC-04",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    },
+    {
+     "function": "Invoices the French site for services since Q3 (EUR 310,000), without a written agreement",
+     "performed_by": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-09",
+       "page": 2
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "Equity in Tramontane DC France SAS (financed by equity contributions)",
+     "owner_in_contract": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 2
+      }
+     ]
+    },
+    {
+     "asset": "Capacity contracts with external customers",
+     "owner_in_contract": "Tramontane Compute SAS",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 7
+      }
+     ]
+    },
+    {
+     "asset": "Margin on third-party use (kept in Compute for now)",
+     "owner_in_contract": "Tramontane Compute SAS (practice; no written rule)",
+     "sources": [
+      {
+       "doc": "DOC-09",
+       "page": 1
+      },
+      {
+       "doc": "DOC-04",
+       "page": 7
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Repayment of the EUR 700 million syndicated bank loan",
+     "borne_by_in_contract": "Tramontane Compute SAS",
+     "control_in_practice": "not documented",
+     "sources": [
+      {
+       "doc": "DOC-06",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "risk": "Revenue and cost sharing of third-party use",
+     "borne_by_in_contract": "not documented",
+     "control_in_practice": "Compute decides the allocation and keeps the margin for now",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 7
+      },
+      {
+       "doc": "DOC-09",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "risk": "Decisions on new capacity",
+     "borne_by_in_contract": "not documented",
+     "control_in_practice": "Two Compute managers sit on the Compute Investment Committee and on the DC France board",
+     "sources": [
+      {
+       "doc": "DOC-10",
+       "page": 4
+      },
+      {
+       "doc": "DOC-10",
+       "page": 5
+      },
+      {
+       "doc": "DOC-09",
+       "page": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity_id": "DCFR",
+   "name": "Tramontane DC France SAS",
+   "characterisation": "Data centre asset owner and capacity provider with limited documented control (confidence medium)",
+   "functions": [
+    {
+     "function": "Provides 12 MW of reserved data centre capacity to Tramontane IP SAS",
+     "performed_by": "Tramontane DC France SAS as provider",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 1
+      },
+      {
+       "doc": "DOC-04",
+       "page": 6
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-DF-610",
+      "responsible": "Hugo Faure (Site Manager)"
+     }
+    },
+    {
+     "function": "Site staff (14 people employed by the site entity)",
+     "performed_by": "Tramontane DC France SAS",
+     "sources": [
+      {
+       "doc": "DOC-09",
+       "page": 2
+      },
+      {
+       "doc": "DOC-12",
+       "page": 1
+      }
+     ],
+     "erp_link": {
+      "cost_centre": "CC-DF-610",
+      "responsible": "Hugo Faure (Site Manager)"
+     }
+    },
+    {
+     "function": "Re-invoices electricity at cost",
+     "performed_by": "Tramontane DC France SAS",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 4
+      }
+     ],
+     "erp_link": null
+    }
+   ],
+   "assets": [
+    {
+     "asset": "GPU clusters and the building",
+     "owner_in_contract": "Tramontane DC France SAS",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Hardware obsolescence (useful life 4 years)",
+     "borne_by_in_contract": "Tramontane DC France SAS",
+     "control_in_practice": "not documented; capacity investments are decided by the Compute Investment Committee",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 5
+      },
+      {
+       "doc": "DOC-10",
+       "page": 4
+      }
+     ]
+    },
+    {
+     "risk": "Third-party use of the capacity and its revenue",
+     "borne_by_in_contract": "not documented",
+     "control_in_practice": "Compute allocates capacity and keeps the margin for now",
+     "sources": [
+      {
+       "doc": "DOC-04",
+       "page": 7
+      },
+      {
+       "doc": "DOC-09",
+       "page": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "contradictions": [
+  {
+   "title": "Munich: contract says Paris directs architecture, interview says Munich decides",
+   "contract_says": {
+    "doc": "DOC-02",
+    "page": 2,
+    "quote": "The Provider has no authority to decide the direction of the Atlas architecture."
+   },
+   "practice_says": {
+    "doc": "DOC-07",
+    "page": 1,
+    "quote": "In practice my team decides."
+   }
+  },
+  {
+   "title": "Munich: contract says Paris approves scope changes, interview says Paris is told after the fact",
+   "contract_says": {
+    "doc": "DOC-02",
+    "page": 2,
+    "quote": "The Principal defines the research programme, the budget and the priorities, and approves any change of scope."
+   },
+   "practice_says": {
+    "doc": "DOC-07",
+    "page": 2,
+    "quote": "The CTO in Paris is informed after the fact."
+   }
+  },
+  {
+   "title": "Data centre: contract minimum use is 85 percent, finance lead reports about 65 percent",
+   "contract_says": {
+    "doc": "DOC-04",
+    "page": 5,
+    "quote": "The Customer commits to a minimum use of 85 percent of the reserved capacity."
+   },
+   "practice_says": {
+    "doc": "DOC-09",
+    "page": 1,
+    "quote": "Around 65 percent for Tramontane IP training and inference, around 35 percent rented to external customers through us."
+   }
+  }
+ ],
+ "missing_information": [
+  "Which entity employs the members of the IP Committee (CEO, CTO, head of legal, head of tax) is not documented.",
+  "The patent applicant and the assignment records are not documented.",
+  "The terms of the Atlas-2 licence for Tramontane US Inc. are not documented. There is no US interview.",
+  "How the Atlas-2 licence for Singapore fits with the Atlas IP licence (DOC-01) is not documented.",
+  "How revenue and costs of third-party data centre use are shared is not documented.",
+  "No written agreement exists yet for Compute services to the French site.",
+  "The basis of the 65 percent and 35 percent split (total site or reserved capacity) is not documented.",
+  "Who maintains the Atlas platform is not described in any contract or interview.",
+  "Whether Licensor teams also perform fine-tuning for Singapore, as DOC-01 clause 5 allows, is not documented.",
+  "The benefit received by each recipient of group management services is not documented.",
+  "The ERP extract shows no legal cost centre in Tramontane HQ SAS, though DOC-13 lists legal services.",
+  "Whether the five Tramontane IP SAS cost centres in the ERP extract cover all its employees is not documented.",
+  "Terms of the contracts between Tramontane Compute SAS and external customers are not documented."
+ ]
+}

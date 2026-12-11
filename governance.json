@@ -1,0 +1,75 @@
+{
+ "source": "DOC-10, DOC-12",
+ "board": {
+  "name": "Group board",
+  "members": "5 (two founders, one investor representative, two independent members)",
+  "meets": "quarterly",
+  "decides": "budget, financing, transfer pricing policy",
+  "source": {
+   "doc": "DOC-10",
+   "page": 3
+  }
+ },
+ "committees": [
+  {
+   "name": "IP Committee (Paris)",
+   "members": "CEO, CTO, head of legal, head of tax",
+   "decides": "Atlas roadmap and licences",
+   "source": {
+    "doc": "DOC-10",
+    "page": 4
+   }
+  },
+  {
+   "name": "Compute Investment Committee",
+   "members": "two managers from Tramontane Compute SAS",
+   "decides": "capacity investments",
+   "source": {
+    "doc": "DOC-10",
+    "page": 4
+   }
+  }
+ ],
+ "localBoards": [
+  {
+   "entity": "DCFR",
+   "text": "Board of two directors: the same two managers of Tramontane Compute SAS",
+   "source": {
+    "doc": "DOC-10",
+    "page": 5
+   }
+  },
+  {
+   "entity": "RES",
+   "text": "Managing director is a Vice President of Tramontane IP SAS",
+   "source": {
+    "doc": "DOC-10",
+    "page": 5
+   }
+  },
+  {
+   "entity": "UKS",
+   "text": "Local manager reports to the CEO",
+   "source": {
+    "doc": "DOC-10",
+    "page": 5
+   }
+  },
+  {
+   "entity": "USI",
+   "text": "Local manager reports to the CEO",
+   "source": {
+    "doc": "DOC-10",
+    "page": 5
+   }
+  },
+  {
+   "entity": "SGP",
+   "text": "Local manager reports to the CEO",
+   "source": {
+    "doc": "DOC-10",
+    "page": 5
+   }
+  }
+ ]
+}

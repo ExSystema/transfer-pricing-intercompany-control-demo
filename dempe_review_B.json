@@ -1,0 +1,1128 @@
+{
+ "asset": "Atlas platform",
+ "team_matrix": [
+  {
+   "team": "Research",
+   "entities": [
+    "LABS",
+    "RES",
+    "USI"
+   ],
+   "D": "control",
+   "E": "control",
+   "M": "support",
+   "P": "support",
+   "Ex": "none",
+   "risk_control": "LABS",
+   "evidence": "The CTO of IP SAS sets the research programme and stops failing lines; Munich executes and reports.",
+   "sources": [
+    {
+     "doc": "DOC-07",
+     "page": 1
+    },
+    {
+     "doc": "DOC-07",
+     "page": 3
+    },
+    {
+     "doc": "DOC-02",
+     "page": 2
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "team": "Engineering",
+   "entities": [
+    "LABS",
+    "RES",
+    "SGP"
+   ],
+   "D": "control",
+   "E": "control",
+   "M": "significant",
+   "P": "none",
+   "Ex": "support",
+   "risk_control": "LABS",
+   "evidence": "Platform Engineering sits in IP SAS and IP SAS owes updates; Munich builds the pipeline; Singapore built a regional toolkit with its own budget.",
+   "sources": [
+    {
+     "doc": "DOC-12",
+     "page": 1
+    },
+    {
+     "doc": "DOC-01",
+     "page": 5
+    },
+    {
+     "doc": "DOC-07",
+     "page": 1
+    },
+    {
+     "doc": "DOC-08",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "team": "Product",
+   "entities": [
+    "LABS"
+   ],
+   "D": "control",
+   "E": "control",
+   "M": "none",
+   "P": "none",
+   "Ex": "significant",
+   "risk_control": "LABS",
+   "evidence": "Product Management in Paris prepares the roadmap and designs the partner programme.",
+   "sources": [
+    {
+     "doc": "DOC-10",
+     "page": 4
+    },
+    {
+     "doc": "DOC-14",
+     "page": 2
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "team": "Sales",
+   "entities": [
+    "LABS",
+    "UKS",
+    "SGP",
+    "USI"
+   ],
+   "D": "none",
+   "E": "support",
+   "M": "none",
+   "P": "none",
+   "Ex": "significant",
+   "risk_control": "LABS",
+   "evidence": "Prices and contracts are set and signed in Paris. Local teams sell, negotiate within limits and pass on customer requests.",
+   "sources": [
+    {
+     "doc": "DOC-05",
+     "page": 2
+    },
+    {
+     "doc": "DOC-14",
+     "page": 1
+    },
+    {
+     "doc": "DOC-14",
+     "page": 2
+    },
+    {
+     "doc": "DOC-14",
+     "page": 3
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "team": "Partners",
+   "entities": [
+    "UKS"
+   ],
+   "D": "none",
+   "E": "support",
+   "M": "none",
+   "P": "none",
+   "Ex": "support",
+   "risk_control": "LABS",
+   "evidence": "UK partner management works under Paris instructions and sends quarterly feedback. Other partner teams are not documented.",
+   "sources": [
+    {
+     "doc": "DOC-05",
+     "page": 2
+    },
+    {
+     "doc": "DOC-05",
+     "page": 4
+    },
+    {
+     "doc": "DOC-14",
+     "page": 2
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1
+    }
+   ]
+  }
+ ],
+ "matrix": [
+  {
+   "entity_id": "HOLD",
+   "D": {
+    "level": "none",
+    "evidence": "No Atlas function documented. HQ services are finance, treasury, HR, legal, IT and group tax.",
+    "sources": [
+     {
+      "doc": "DOC-13",
+      "page": 1
+     }
+    ]
+   },
+   "E": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-13",
+      "page": 1
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-13",
+      "page": 1
+     }
+    ]
+   },
+   "P": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-13",
+      "page": 1
+     }
+    ]
+   },
+   "Ex": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-13",
+      "page": 1
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "LABS",
+   "D": {
+    "level": "control",
+    "evidence": "Owns the platform; CTO, Product and Platform Engineering sit here; the IP Committee decides the roadmap.",
+    "sources": [
+     {
+      "doc": "DOC-01",
+      "page": 1
+     },
+     {
+      "doc": "DOC-10",
+      "page": 4
+     },
+     {
+      "doc": "DOC-12",
+      "page": 1
+     }
+    ]
+   },
+   "E": {
+    "level": "control",
+    "evidence": "Retains rights in enhancements it develops; directs Munich research.",
+    "sources": [
+     {
+      "doc": "DOC-01",
+      "page": 3
+     },
+     {
+      "doc": "DOC-02",
+      "page": 2
+     }
+    ]
+   },
+   "M": {
+    "level": "significant",
+    "evidence": "Provides updates and documentation to the licensee; Platform Engineering has 120 staff.",
+    "sources": [
+     {
+      "doc": "DOC-01",
+      "page": 5
+     },
+     {
+      "doc": "DOC-12",
+      "page": 1
+     }
+    ]
+   },
+   "P": {
+    "level": "control",
+    "evidence": "Patents are filed by the Paris legal team; IP and Legal sits here.",
+    "sources": [
+     {
+      "doc": "DOC-07",
+      "page": 2
+     },
+     {
+      "doc": "DOC-12",
+      "page": 1
+     }
+    ]
+   },
+   "Ex": {
+    "level": "control",
+    "evidence": "Licenses the IP, sets prices and signs customer and partner contracts.",
+    "sources": [
+     {
+      "doc": "DOC-01",
+      "page": 3
+     },
+     {
+      "doc": "DOC-05",
+      "page": 2
+     },
+     {
+      "doc": "DOC-14",
+      "page": 2
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "RES",
+   "D": {
+    "level": "significant",
+    "evidence": "Builds the training pipeline and runs experiments; the programme is set in Paris.",
+    "sources": [
+     {
+      "doc": "DOC-07",
+      "page": 1
+     },
+     {
+      "doc": "DOC-02",
+      "page": 2
+     }
+    ]
+   },
+   "E": {
+    "level": "significant",
+    "evidence": "Model Architecture Team and Training Pipeline Team sit here; direction is not decided here.",
+    "sources": [
+     {
+      "doc": "DOC-12",
+      "page": 1
+     },
+     {
+      "doc": "DOC-02",
+      "page": 2
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-02",
+      "page": 1
+     }
+    ]
+   },
+   "P": {
+    "level": "support",
+    "evidence": "Researchers are named as inventors; rights are assigned to IP SAS.",
+    "sources": [
+     {
+      "doc": "DOC-07",
+      "page": 2
+     },
+     {
+      "doc": "DOC-02",
+      "page": 3
+     }
+    ]
+   },
+   "Ex": {
+    "level": "none",
+    "evidence": "Works only on Atlas, for no third party.",
+    "sources": [
+     {
+      "doc": "DOC-07",
+      "page": 3
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "UKS",
+   "D": {
+    "level": "none",
+    "evidence": "Passes on customer requests; Paris decides what the platform does next.",
+    "sources": [
+     {
+      "doc": "DOC-14",
+      "page": 3
+     }
+    ]
+   },
+   "E": {
+    "level": "support",
+    "evidence": "Sends quarterly feedback on the partner programme.",
+    "sources": [
+     {
+      "doc": "DOC-14",
+      "page": 2
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-05",
+      "page": 1
+     }
+    ]
+   },
+   "P": {
+    "level": "none",
+    "evidence": "Customer and partner lists belong to IP SAS.",
+    "sources": [
+     {
+      "doc": "DOC-05",
+      "page": 3
+     }
+    ]
+   },
+   "Ex": {
+    "level": "support",
+    "evidence": "Sales support, partner management and customer success in UK and Ireland, under Paris control.",
+    "sources": [
+     {
+      "doc": "DOC-05",
+      "page": 1
+     },
+     {
+      "doc": "DOC-05",
+      "page": 2
+     },
+     {
+      "doc": "DOC-14",
+      "page": 1
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "SGP",
+   "D": {
+    "level": "support",
+    "evidence": "Sends roadmap requests; 11 FTE described as applied research and customer engineering in the cost sharing document.",
+    "sources": [
+     {
+      "doc": "DOC-08",
+      "page": 3
+     },
+     {
+      "doc": "DOC-03",
+      "page": 5
+     }
+    ]
+   },
+   "E": {
+    "level": "significant",
+    "evidence": "Built a regional toolkit with its own budget and may localise and adapt the IP.",
+    "sources": [
+     {
+      "doc": "DOC-08",
+      "page": 1
+     },
+     {
+      "doc": "DOC-01",
+      "page": 9
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-08",
+      "page": 1
+     }
+    ]
+   },
+   "P": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-01",
+      "page": 9
+     }
+    ]
+   },
+   "Ex": {
+    "level": "significant",
+    "evidence": "Distributes Atlas services in Asia-Pacific with a right to sublicense; does fine-tuning and sales engineering.",
+    "sources": [
+     {
+      "doc": "DOC-01",
+      "page": 1
+     },
+     {
+      "doc": "DOC-01",
+      "page": 3
+     },
+     {
+      "doc": "DOC-08",
+      "page": 1
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "USI",
+   "D": {
+    "level": "support",
+    "evidence": "2 research FTE on the Atlas-2 programme; US research cost centre has 2 staff.",
+    "sources": [
+     {
+      "doc": "DOC-03",
+      "page": 5
+     },
+     {
+      "doc": "DOC-12",
+      "page": 1
+     }
+    ]
+   },
+   "E": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-03",
+      "page": 5
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-03",
+      "page": 5
+     }
+    ]
+   },
+   "P": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-03",
+      "page": 1
+     }
+    ]
+   },
+   "Ex": {
+    "level": "significant",
+    "evidence": "9 sales and deployment FTE; receives a licence over its territory.",
+    "sources": [
+     {
+      "doc": "DOC-03",
+      "page": 1
+     },
+     {
+      "doc": "DOC-03",
+      "page": 5
+     },
+     {
+      "doc": "DOC-12",
+      "page": 1
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "CHLD",
+   "D": {
+    "level": "support",
+    "evidence": "Supplies capacity used for training and inference; decides capacity investments and allocation.",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 6
+     },
+     {
+      "doc": "DOC-04",
+      "page": 7
+     },
+     {
+      "doc": "DOC-10",
+      "page": 4
+     }
+    ]
+   },
+   "E": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 7
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 7
+     }
+    ]
+   },
+   "P": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 7
+     }
+    ]
+   },
+   "Ex": {
+    "level": "none",
+    "evidence": "Compute is a separate activity from Atlas licensing.",
+    "sources": [
+     {
+      "doc": "DOC-10",
+      "page": 2
+     }
+    ]
+   }
+  },
+  {
+   "entity_id": "DCFR",
+   "D": {
+    "level": "support",
+    "evidence": "Owns the data centre capacity IP SAS uses for model training and inference.",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 2
+     },
+     {
+      "doc": "DOC-04",
+      "page": 6
+     }
+    ]
+   },
+   "E": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 1
+     }
+    ]
+   },
+   "M": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 1
+     }
+    ]
+   },
+   "P": {
+    "level": "none",
+    "evidence": "not documented",
+    "sources": [
+     {
+      "doc": "DOC-04",
+      "page": 1
+     }
+    ]
+   },
+   "Ex": {
+    "level": "none",
+    "evidence": "Compute is a separate activity from Atlas licensing.",
+    "sources": [
+     {
+      "doc": "DOC-10",
+      "page": 2
+     }
+    ]
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "severity": "high",
+   "title": "Singapore owns a toolkit it funded; no licence-back to the IP owner",
+   "entities": [
+    "SGP",
+    "LABS"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-01",
+     "page": 9,
+     "quote": "Any improvements, adaptations or tools created by the Licensee shall be owned by the Licensee."
+    },
+    {
+     "doc": "DOC-01",
+     "page": 9,
+     "quote": "No licence-back to the Licensor is provided for in this agreement."
+    },
+    {
+     "doc": "DOC-08",
+     "page": 1,
+     "quote": "Singapore, from our own budget. About USD 2.4 million over eighteen months."
+    },
+    {
+     "doc": "DOC-08",
+     "page": 2,
+     "quote": "Paris has not asked for it. Other regions have asked to use it."
+    }
+   ],
+   "why_it_matters": "A licensee funds, owns and uses an enhancement of Atlas. Other regions want it. The IP owner has no documented right to it or control over it. Ownership of enhancement value needs review.",
+   "suggested_check": "Confirm whether the toolkit is a derivative of Atlas IP. Check who may license it to other regions and who controls its development.",
+   "confidence": "high"
+  },
+  {
+   "id": "F2",
+   "severity": "high",
+   "title": "Buy-in set on projections; actual results are higher and no adjustment clause",
+   "entities": [
+    "USI",
+    "SGP"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-03",
+     "page": 6,
+     "quote": "Tramontane US and Singapore pay a buy-in of USD 18.0 million for pre-existing Atlas-1 contributions"
+    },
+    {
+     "doc": "DOC-03",
+     "page": 7,
+     "quote": "Revenue: year 1 = 80, year 2 = 120, year 3 = 150."
+    },
+    {
+     "doc": "DOC-03",
+     "page": 7,
+     "quote": "No price adjustment clause is provided."
+    },
+    {
+     "doc": "DOC-03",
+     "page": 8,
+     "quote": "Revenue: year 1 = 112, year 2 = 171. Operating profit: year 1 = 29, year 2 = 47."
+    }
+   ],
+   "why_it_matters": "Actual revenue and profit to date are higher than the valuation projections in both years. The contract has no way to adjust the buy-in. The payers are exposed to the outcome difference.",
+   "suggested_check": "Confirm the actuals are on the same Atlas-1 basis as the projections. Review the facts known at valuation date and the case for an adjustment.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F3",
+   "severity": "high",
+   "title": "Cost-sharing payers fund Atlas-2 but do not decide the roadmap or budget",
+   "entities": [
+    "USI",
+    "SGP"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-03",
+     "page": 3,
+     "quote": "Shares of contributions set from expected benefits: Tramontane IP 60 percent, Tramontane US 25 percent, Singapore 15 percent."
+    },
+    {
+     "doc": "DOC-03",
+     "page": 4,
+     "quote": "The development roadmap and budget are decided by the IP Committee in Paris."
+    },
+    {
+     "doc": "DOC-03",
+     "page": 4,
+     "quote": "Participants other than Tramontane IP receive reports and may propose priorities."
+    },
+    {
+     "doc": "DOC-03",
+     "page": 5,
+     "quote": "Tramontane US Inc. staff on the programme: 2 research FTE and 9 sales and deployment FTE."
+    },
+    {
+     "doc": "DOC-08",
+     "page": 3,
+     "quote": "Paris. We send requests."
+    }
+   ],
+   "why_it_matters": "Two participants fund part of Atlas-2 development. They only receive reports and propose priorities. Their research staff is small. Their ability to control development risk is not shown.",
+   "suggested_check": "Ask what decisions US and Singapore staff take. Check the cost centres behind the programme staff. Compare the actual contribution split with expected shares in code.",
+   "confidence": "high"
+  },
+  {
+   "id": "F4",
+   "severity": "medium",
+   "title": "Singapore has a royalty licence and a cost-sharing licence over Atlas",
+   "entities": [
+    "SGP",
+    "LABS"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-01",
+     "page": 3,
+     "quote": "Exclusive, non-transferable licence to use and sublicense the Atlas IP in Asia-Pacific."
+    },
+    {
+     "doc": "DOC-01",
+     "page": 7,
+     "quote": "5.0 percent of the Licensee's net revenue from Atlas-based services, invoiced quarterly in USD."
+    },
+    {
+     "doc": "DOC-03",
+     "page": 1,
+     "quote": "Legal ownership of Atlas-2 is held by Tramontane IP SAS; Tramontane US and Singapore receive a licence over their territory."
+    }
+   ],
+   "why_it_matters": "Singapore pays a royalty for the Atlas IP and also pays a buy-in and shares costs for Atlas-2. How the two arrangements fit together is not documented. Overlap or gaps in rights and payments are possible.",
+   "suggested_check": "Map which versions of Atlas each document covers. Check that no right is paid for twice or left unpaid.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F5",
+   "severity": "medium",
+   "title": "Munich research is paid as a contract provider but builds core Atlas parts",
+   "entities": [
+    "RES",
+    "LABS"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-07",
+     "page": 1,
+     "quote": "We run experiments and build the training pipeline of Atlas."
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1,
+     "quote": "CC-DE-210 | Research Tramontane GmbH | Model Architecture Team | Research | 24 | Dr Lena Vogt (Head of Research)"
+    },
+    {
+     "doc": "DOC-02",
+     "page": 2,
+     "quote": "The Provider has no authority to decide the direction of the Atlas architecture."
+    },
+    {
+     "doc": "DOC-02",
+     "page": 4,
+     "quote": "The Provider bears no development risk and no funding risk."
+    }
+   ],
+   "why_it_matters": "The Munich team of 38 builds the training pipeline and has an architecture team. The contract treats it as a routine provider. Control by Paris is documented, so the review point is the weight of its contribution.",
+   "suggested_check": "Review which outputs are core to Atlas value. Check how often Paris changes the programme and whether the cost plus return reflects the contribution.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F6",
+   "severity": "medium",
+   "title": "Contract has Licensor teams do fine-tuning; Singapore staff also do it",
+   "entities": [
+    "SGP",
+    "LABS"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-01",
+     "page": 5,
+     "quote": "The Licensee may request customer-specific fine-tuning from Licensor teams at cost plus 8 percent."
+    },
+    {
+     "doc": "DOC-08",
+     "page": 1,
+     "quote": "Sales engineering, customer fine-tuning, and a regional toolkit we built to deploy Atlas on local infrastructure."
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1,
+     "quote": "CC-SG-310 | Tramontane Singapore Pte Ltd | Customer Engineering and Fine-tuning | Sales | 7 | Wei Lin Chua (Country Head)"
+    }
+   ],
+   "why_it_matters": "The licence says fine-tuning can come from Licensor teams. Singapore describes doing fine-tuning itself. Who performs it, and who is paid for it, is unclear. This affects the enhancement analysis.",
+   "suggested_check": "Ask Singapore how often it uses Licensor fine-tuning. Check invoices under clause 5 and the cost centre CC-SG-310.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F7",
+   "severity": "medium",
+   "title": "IP Committee includes HQ roles; the deciding entity for Atlas is unclear",
+   "entities": [
+    "LABS",
+    "HOLD"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-10",
+     "page": 4,
+     "quote": "IP Committee (Paris): CEO, CTO, head of legal, head of tax; decides the Atlas roadmap and licences."
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1,
+     "quote": "CC-HQ-020 | Tramontane HQ SAS | Group Tax | Tax | 6 | Nadia Perrin (Head of Tax)"
+    },
+    {
+     "doc": "DOC-10",
+     "page": 3,
+     "quote": "Approves budget, financing, and transfer pricing policy."
+    }
+   ],
+   "why_it_matters": "The Head of Tax sits in HQ and the board approves the budget. The employer of the CEO is not documented. Decisions on the IP owned by IP SAS may be taken by people from another entity.",
+   "suggested_check": "Confirm which entity employs each committee member and the CEO. Check board and committee minutes for who decides on Atlas.",
+   "confidence": "low"
+  },
+  {
+   "id": "F8",
+   "severity": "medium",
+   "title": "Compute asset owner does not decide use; third-party revenue sharing not defined",
+   "entities": [
+    "DCFR",
+    "CHLD"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-04",
+     "page": 2,
+     "quote": "The GPU clusters and the building are owned by the Provider, financed by equity contributions from Tramontane Compute SAS."
+    },
+    {
+     "doc": "DOC-04",
+     "page": 7,
+     "quote": "The allocation of capacity between group use and third-party use is decided by Tramontane Compute SAS."
+    },
+    {
+     "doc": "DOC-10",
+     "page": 5,
+     "quote": "Tramontane DC France SAS has a board of two directors, the same two managers of Tramontane Compute SAS."
+    },
+    {
+     "doc": "DOC-09",
+     "page": 1,
+     "quote": "Not yet defined. We keep the margin in Tramontane Compute for now and credit the site at the internal price."
+    }
+   ],
+   "why_it_matters": "The entity that owns the data centre assets does not decide how they are used. Revenue from outside use is not shared by a written rule. This concerns the compute input to Atlas, not the Atlas IP itself.",
+   "suggested_check": "Ask for the rule on third-party revenue and cost sharing. Check who bears hardware and utilisation risk in practice.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F9",
+   "severity": "low",
+   "title": "Compute entity invoices the site for services with no written agreement",
+   "entities": [
+    "CHLD",
+    "DCFR"
+   ],
+   "evidence": [
+    {
+     "doc": "DOC-09",
+     "page": 2,
+     "quote": "Engineering, construction management and operations come from Tramontane Compute, about 30 people."
+    },
+    {
+     "doc": "DOC-09",
+     "page": 2,
+     "quote": "We started invoicing the French site in Q3, EUR 310,000. There is no written agreement yet, we plan one for next year."
+    }
+   ],
+   "why_it_matters": "Construction and operations for the site are performed by one entity and invoiced to another with no contract. The split of site operation functions between the two is not formally documented.",
+   "suggested_check": "Request the service terms and the basis of the Q3 invoice. Check which entity controls site maintenance.",
+   "confidence": "medium"
+  }
+ ],
+ "checked_and_consistent": [
+  {
+   "title": "IP SAS is owner of Atlas IP in all documents that mention ownership",
+   "sources": [
+    {
+     "doc": "DOC-01",
+     "page": 1
+    },
+    {
+     "doc": "DOC-02",
+     "page": 3
+    },
+    {
+     "doc": "DOC-03",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "Munich research direction: contract and interview both say Paris decides",
+   "sources": [
+    {
+     "doc": "DOC-02",
+     "page": 2
+    },
+    {
+     "doc": "DOC-07",
+     "page": 1
+    },
+    {
+     "doc": "DOC-07",
+     "page": 2
+    },
+    {
+     "doc": "DOC-07",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "title": "Research results and patents go to IP SAS; legal team in Paris files patents",
+   "sources": [
+    {
+     "doc": "DOC-02",
+     "page": 3
+    },
+    {
+     "doc": "DOC-07",
+     "page": 2
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "Munich managing director is a VP of IP SAS in both documents",
+   "sources": [
+    {
+     "doc": "DOC-02",
+     "page": 5
+    },
+    {
+     "doc": "DOC-10",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "title": "UK team: prices and contracts set and signed in Paris, in contract and interview",
+   "sources": [
+    {
+     "doc": "DOC-05",
+     "page": 2
+    },
+    {
+     "doc": "DOC-14",
+     "page": 1
+    },
+    {
+     "doc": "DOC-14",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "title": "UK partner programme designed by Product Management in Paris",
+   "sources": [
+    {
+     "doc": "DOC-10",
+     "page": 4
+    },
+    {
+     "doc": "DOC-14",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "title": "Atlas roadmap decided in Paris according to IP Committee, Singapore and UK",
+   "sources": [
+    {
+     "doc": "DOC-10",
+     "page": 4
+    },
+    {
+     "doc": "DOC-08",
+     "page": 3
+    },
+    {
+     "doc": "DOC-14",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "title": "UK, Singapore and Munich headcounts match across accounts, ERP and interviews",
+   "sources": [
+    {
+     "doc": "DOC-11",
+     "page": 1
+    },
+    {
+     "doc": "DOC-05",
+     "page": 5
+    },
+    {
+     "doc": "DOC-14",
+     "page": 1
+    },
+    {
+     "doc": "DOC-08",
+     "page": 1
+    },
+    {
+     "doc": "DOC-07",
+     "page": 1
+    },
+    {
+     "doc": "DOC-12",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "Customer and partner lists belong to IP SAS; UK bears no market risk by contract",
+   "sources": [
+    {
+     "doc": "DOC-05",
+     "page": 3
+    },
+    {
+     "doc": "DOC-05",
+     "page": 4
+    }
+   ]
+  }
+ ]
+}

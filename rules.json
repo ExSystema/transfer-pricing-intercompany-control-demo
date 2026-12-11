@@ -1,0 +1,96 @@
+{
+ "asOf": "11 Dec 2026",
+ "note": "Reminders compiled from the sources named on each card. They are not legal advice, they are not exhaustive and each point should be confirmed with local advisers.",
+ "countries": {
+  "FR": {
+   "name": "France",
+   "items": [
+    {
+     "text": "Transfer pricing documentation under Article L.13 AA LPF applies to entities above a size threshold. Sources differ on the level: EUR 150 million of turnover or gross assets for years from 2024 (Chambers 2026, PwC 2023 alert); the earlier threshold was EUR 400 million.",
+     "src": "Chambers Transfer Pricing 2026 (France); PwC Tax Insights, 22 Dec 2023",
+     "url": "https://chambers.com/practice-guides/guides/transfer-pricing-2026/france/law-and-practice"
+    },
+    {
+     "text": "Documentation must be available from the first day of a tax audit. A simplified annual filing is due within six months after the corporate income tax return deadline.",
+     "src": "Chambers 2026; CMS Tax Connect Flash, Feb 2014",
+     "url": "https://cms.law/en/int/publication/france-new-regulations-in-relation-with-transfer-pricing-tax-connect-flash"
+    }
+   ]
+  },
+  "DE": {
+   "name": "Germany",
+   "items": [
+    {
+     "text": "Local file required when intercompany supplies of goods exceed EUR 6 million or other transactions (such as services) exceed EUR 600,000 per year. Master file for entities with at least EUR 100 million revenue.",
+     "src": "CMS expert guide, Germany; Taxand Germany 2025",
+     "url": "https://cms.law/en/int/expert-guides/cms-expert-guide-to-transfer-pricing-documentation/germany"
+    },
+    {
+     "text": "Since 1 January 2025: transaction matrix, master file and extraordinary transaction documentation to be submitted within 30 days of an audit notification, without request. Local file within 30 days of request.",
+     "src": "KPMG TaxNewsFlash, Dec 2026; Kroll, Mar 2025",
+     "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/germany-transfer-pricing-documentation-audit-notification-insights.html"
+    }
+   ]
+  },
+  "UK": {
+   "name": "United Kingdom",
+   "items": [
+    {
+     "text": "Master file and local file must be kept and preserved by UK entities of groups with consolidated revenue of at least EUR 750 million, for accounting periods beginning on or after 1 April 2023. They are not filed with the tax return; they must be available to HMRC on request (30 days reported by Forvis Mazars).",
+     "src": "Transfer Pricing Records Regulations 2023; HMRC guidance; Forvis Mazars",
+     "url": "https://www.legislation.gov.uk/uksi/2023/818/made"
+    },
+    {
+     "text": "A GBP 1 million de minimis applies by category of transactions in the local file (KPMG UK). A country-by-country report is due 12 months after the period end (HMRC IEIM300050). No public CbCR regime found in these sources; a trade article says the UK appears to have dropped its commitment (paywalled).",
+     "src": "KPMG UK; HMRC IEIM300050; International Tax Review",
+     "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim300050"
+    }
+   ]
+  },
+  "SG": {
+   "name": "Singapore",
+   "items": [
+    {
+     "text": "Contemporaneous documentation is required for taxpayers above the revenue and transaction thresholds (gross revenue above S$10 million is the general test), with exemptions for certain safe harbour cases.",
+     "src": "IRAS transfer pricing pages; Crowe Singapore 2024",
+     "url": "https://www.iras.gov.sg/taxes/international-tax/transfer-pricing"
+    },
+    {
+     "text": "A 5% cost mark-up is accepted for listed routine support services. Royalty and R&D-related charges are not routine support services. A safe harbour margin applies to related-party loans up to S$15 million (1.80% for 2026 per ASEAN Briefing).",
+     "src": "IRAS (companies servicing only related parties); ASEAN Briefing",
+     "url": "https://www.iras.gov.sg/taxes/corporate-income-tax/specific-industries/companies-servicing-only-related-companies"
+    },
+    {
+     "text": "An automatic 5% surcharge applies to upward transfer pricing adjustments.",
+     "src": "ASEAN Briefing",
+     "url": "https://www.aseanbriefing.com/doing-business-guide/singapore/taxation-and-accounting/international-taxation-in-singapore"
+    }
+   ]
+  },
+  "US": {
+   "name": "United States",
+   "items": [
+    {
+     "text": "Not covered by the sources retrieved for this demo (US section 482 and penalty rules).",
+     "src": "none",
+     "url": ""
+    }
+   ]
+  }
+ },
+ "publicCbCR": {
+  "title": "Public country-by-country reporting (EU directive 2021/2101)",
+  "items": [
+   {
+    "text": "Applies to groups with consolidated revenue of at least EUR 750 million in each of the last two consecutive financial years, for EU-parented groups and for non-EU groups with qualifying EU presence.",
+    "src": "KPMG, EU public CbyC, Nov 2026; Deloitte, June 2025",
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/10/eu-public-cbyc-november-2026.pdf"
+   },
+   {
+    "text": "Applies to financial years starting on or after 22 June 2024. Publication deadline is 12 months after the balance sheet date, member states may be stricter. National transposition is not uniform.",
+    "src": "Deloitte, June 2025; RSM Australia",
+    "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2024/dttl-tax-public-country-by-country-reporting.pdf"
+   }
+  ]
+ }
+}

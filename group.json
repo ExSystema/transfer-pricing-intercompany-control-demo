@@ -1,0 +1,667 @@
+{
+ "entities": [
+  {
+   "id": "HOLD",
+   "name": "Tramontane HQ SAS",
+   "short": "Tramontane HQ",
+   "country": "FR",
+   "x": 130,
+   "y": 330
+  },
+  {
+   "id": "LABS",
+   "name": "Tramontane IP SAS",
+   "short": "Tramontane IP",
+   "country": "FR",
+   "x": 480,
+   "y": 190
+  },
+  {
+   "id": "RES",
+   "name": "Research Tramontane GmbH",
+   "short": "Research Tramontane",
+   "country": "DE",
+   "x": 130,
+   "y": 190
+  },
+  {
+   "id": "SGP",
+   "name": "Tramontane Singapore Pte Ltd",
+   "short": "Tramontane Singapore",
+   "country": "SG",
+   "x": 850,
+   "y": 190
+  },
+  {
+   "id": "USI",
+   "name": "Tramontane US Inc.",
+   "short": "Tramontane US",
+   "country": "US",
+   "x": 850,
+   "y": 350
+  },
+  {
+   "id": "CHLD",
+   "name": "Tramontane Compute SAS",
+   "short": "Tramontane Compute",
+   "country": "FR",
+   "x": 480,
+   "y": 350
+  },
+  {
+   "id": "DCFR",
+   "name": "Tramontane DC France SAS",
+   "short": "Tramontane DC France",
+   "country": "FR",
+   "x": 230,
+   "y": 480
+  },
+  {
+   "id": "UKS",
+   "name": "Tramontane UK Ltd",
+   "short": "Tramontane UK",
+   "country": "UK",
+   "x": 770,
+   "y": 480
+  }
+ ],
+ "contacts": {
+  "SGP": {
+   "name": "Mara Veltin",
+   "role": "Finance Controller, Tramontane Singapore",
+   "phone": "+65 0000 0000 (fictional)",
+   "mail": "mara.veltin@example.invalid"
+  },
+  "LABS": {
+   "name": "Hélène Dorval",
+   "role": "Finance Director, Tramontane IP",
+   "phone": "+33 0 00 00 00 00 (fictional)",
+   "mail": "helene.dorval@example.invalid"
+  },
+  "RES": {
+   "name": "Jonas Keller",
+   "role": "Engineering Lead, Research Tramontane",
+   "phone": "+49 000 0000000 (fictional)",
+   "mail": "jonas.keller@example.invalid"
+  },
+  "DCFR": {
+   "name": "Hugo Faure",
+   "role": "Site Manager, Tramontane DC France",
+   "phone": "+33 0 00 00 00 01 (fictional)",
+   "mail": "hugo.faure@example.invalid"
+  },
+  "CHLD": {
+   "name": "Mathis Roche",
+   "role": "Finance Lead, Tramontane Compute",
+   "phone": "+33 0 00 00 00 02 (fictional)",
+   "mail": "mathis.roche@example.invalid"
+  },
+  "USI": {
+   "name": "Priya Raman",
+   "role": "VP Sales, Tramontane US Inc.",
+   "phone": "+1 000 000 0000 (fictional)",
+   "mail": "priya.raman@example.invalid"
+  },
+  "HOLD": {
+   "name": "Nadia Perrin",
+   "role": "Head of Tax, Tramontane Group",
+   "phone": "+33 0 00 00 00 03 (fictional)",
+   "mail": "nadia.perrin@example.invalid"
+  },
+  "UKS": {
+   "name": "Oliver Marsh",
+   "role": "Head of Partnerships, Tramontane UK",
+   "phone": "+44 0000 000000 (fictional)",
+   "mail": "oliver.marsh@example.invalid"
+  }
+ },
+ "flows": [
+  {
+   "id": "F1",
+   "name": "Atlas IP licence",
+   "type": "IP licence",
+   "from": "LABS",
+   "to": "SGP",
+   "edges": [
+    [
+     "LABS",
+     "SGP"
+    ]
+   ],
+   "method": "royalty",
+   "unitLabel": "% of net revenue",
+   "rate": 5.0,
+   "range": [
+    4.2,
+    5.8
+   ],
+   "tol": 0.5,
+   "currency": "USD",
+   "agreement": "DOC-01",
+   "page": 7,
+   "docs": [
+    {
+     "label": "Licence agreement",
+     "doc": "DOC-01",
+     "status": "available"
+    },
+    {
+     "label": "Royalty benchmark study 2025",
+     "doc": null,
+     "status": "available"
+    },
+    {
+     "label": "Local file Singapore 2025",
+     "doc": null,
+     "status": "outdated",
+     "note": "Prepared on 2025 facts; improvements clause not reflected"
+    }
+   ],
+   "history": [
+    {
+     "year": 2024,
+     "amount": 2000000,
+     "implied": 4.8
+    },
+    {
+     "year": 2025,
+     "amount": 2900000,
+     "implied": 5.0
+    }
+   ],
+   "invoices": [
+    {
+     "no": "INV-2026-014",
+     "label": "Q1 royalty",
+     "base": 14000000,
+     "billed": 700000
+    },
+    {
+     "no": "INV-2026-027",
+     "label": "Q2 royalty",
+     "base": 14500000,
+     "billed": 725000
+    },
+    {
+     "no": "INV-2026-039",
+     "label": "Q3 royalty",
+     "base": 15000000,
+     "billed": 1065000
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "name": "Contract R&D services",
+   "type": "Services (cost plus)",
+   "from": "RES",
+   "to": "LABS",
+   "edges": [
+    [
+     "RES",
+     "LABS"
+    ]
+   ],
+   "method": "costplus",
+   "unitLabel": "% mark-up on costs",
+   "rate": 8.0,
+   "range": [
+    6.5,
+    9.5
+   ],
+   "tol": 0.5,
+   "currency": "EUR",
+   "agreement": "DOC-02",
+   "page": 4,
+   "docs": [
+    {
+     "label": "R&D services agreement",
+     "doc": "DOC-02",
+     "status": "available"
+    },
+    {
+     "label": "Cost-plus benchmark 2025",
+     "doc": null,
+     "status": "available"
+    },
+    {
+     "label": "Cost base reconciliation Q3",
+     "doc": null,
+     "status": "missing"
+    }
+   ],
+   "history": [
+    {
+     "year": 2024,
+     "amount": 6500000,
+     "implied": 8.0
+    },
+    {
+     "year": 2025,
+     "amount": 7600000,
+     "implied": 8.0
+    }
+   ],
+   "invoices": [
+    {
+     "no": "INV-DE-101",
+     "label": "Q1 R&D services",
+     "base": 1700000,
+     "billed": 1836000
+    },
+    {
+     "no": "INV-DE-102",
+     "label": "Q2 R&D services",
+     "base": 1750000,
+     "billed": 1890000
+    },
+    {
+     "no": "INV-DE-103",
+     "label": "Q3 R&D services",
+     "base": 1800000,
+     "billed": 1944000
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "name": "Sales and partner support services",
+   "type": "Services (cost plus)",
+   "from": "UKS",
+   "to": "LABS",
+   "edges": [
+    [
+     "UKS",
+     "LABS"
+    ]
+   ],
+   "method": "costplus",
+   "unitLabel": "% mark-up on costs",
+   "rate": 7.0,
+   "range": [
+    5.0,
+    9.0
+   ],
+   "tol": 0.5,
+   "currency": "GBP",
+   "agreement": "DOC-05",
+   "page": 4,
+   "docs": [
+    {
+     "label": "Services agreement",
+     "doc": "DOC-05",
+     "status": "available"
+    },
+    {
+     "label": "Cost-plus benchmark 2025",
+     "doc": null,
+     "status": "available"
+    },
+    {
+     "label": "Partner pipeline report Q3",
+     "doc": null,
+     "status": "available"
+    }
+   ],
+   "history": [
+    {
+     "year": 2024,
+     "amount": 3100000,
+     "implied": 7.0
+    },
+    {
+     "year": 2025,
+     "amount": 3600000,
+     "implied": 7.0
+    }
+   ],
+   "invoices": [
+    {
+     "no": "INV-UK-201",
+     "label": "Q1 services",
+     "base": 880000,
+     "billed": 941600
+    },
+    {
+     "no": "INV-UK-202",
+     "label": "Q2 services",
+     "base": 900000,
+     "billed": 963000
+    },
+    {
+     "no": "INV-UK-203",
+     "label": "Q3 services",
+     "base": 920000,
+     "billed": 984400
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "name": "Construction and operations services",
+   "type": "Intragroup services",
+   "from": "CHLD",
+   "to": "DCFR",
+   "edges": [
+    [
+     "CHLD",
+     "DCFR"
+    ]
+   ],
+   "method": "none",
+   "unitLabel": "",
+   "rate": null,
+   "range": null,
+   "tol": 0,
+   "currency": "EUR",
+   "agreement": null,
+   "docs": [
+    {
+     "label": "Services agreement",
+     "doc": null,
+     "status": "missing",
+     "note": "DOC-09 p.2: no written agreement yet"
+    },
+    {
+     "label": "Cost base and allocation key",
+     "doc": null,
+     "status": "missing"
+    }
+   ],
+   "history": [],
+   "invoices": [
+    {
+     "no": "INV-CH-031",
+     "label": "Q3 construction and operations services",
+     "base": null,
+     "billed": 310000
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "labelT": 0.7,
+   "name": "Data centre capacity, France",
+   "type": "Capacity and services",
+   "from": "DCFR",
+   "to": "LABS",
+   "edges": [
+    [
+     "DCFR",
+     "LABS"
+    ]
+   ],
+   "method": "unitprice",
+   "unitLabel": "EUR per kW per month",
+   "rate": 118,
+   "range": [
+    105,
+    130
+   ],
+   "tol": 2,
+   "currency": "EUR",
+   "agreement": "DOC-04",
+   "page": 3,
+   "docs": [
+    {
+     "label": "Capacity agreement",
+     "doc": "DOC-04",
+     "status": "available"
+    },
+    {
+     "label": "Colocation benchmark 2026",
+     "doc": null,
+     "status": "available"
+    },
+    {
+     "label": "Third-party use allocation memo",
+     "doc": null,
+     "status": "missing",
+     "note": "DOC-04 p.7 and DOC-09 p.1: sharing of third-party use not defined"
+    },
+    {
+     "label": "Utilisation report (take-or-pay)",
+     "doc": null,
+     "status": "available"
+    }
+   ],
+   "history": [
+    {
+     "year": 2025,
+     "amount": 16700000,
+     "implied": 116.0
+    }
+   ],
+   "invoices": [
+    {
+     "no": "INV-DC-Q2",
+     "label": "Q2 capacity 12 MW",
+     "base": 36000,
+     "billed": 4248000
+    },
+    {
+     "no": "INV-DC-Q3",
+     "label": "Q3 capacity 12 MW",
+     "base": 36000,
+     "billed": 4572000
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "labelT": 0.3,
+   "name": "Loan to Tramontane Compute",
+   "type": "Financing",
+   "from": "HOLD",
+   "to": "CHLD",
+   "edges": [
+    [
+     "HOLD",
+     "CHLD"
+    ]
+   ],
+   "method": "interest",
+   "unitLabel": "% per year",
+   "rate": 4.1,
+   "range": [
+    5.0,
+    6.4
+   ],
+   "tol": 0.2,
+   "currency": "EUR",
+   "agreement": "DOC-06",
+   "page": 2,
+   "docs": [
+    {
+     "label": "Loan agreement",
+     "doc": "DOC-06",
+     "status": "available"
+    },
+    {
+     "label": "Credit rating analysis",
+     "doc": null,
+     "status": "outdated",
+     "note": "DOC-06 p.3: dated before the EUR 700m bank loan"
+    }
+   ],
+   "history": [],
+   "invoices": [
+    {
+     "no": "INT-HQ-Q3",
+     "label": "Q3 interest on EUR 100m",
+     "base": 100000000,
+     "billed": 1025000
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "name": "Atlas-2 cost contribution arrangement",
+   "type": "Cost sharing and buy-in",
+   "from": "LABS",
+   "to": "USI",
+   "edges": [
+    [
+     "LABS",
+     "USI"
+    ],
+    [
+     "USI",
+     "SGP"
+    ]
+   ],
+   "method": "share",
+   "participants": [
+    "LABS",
+    "USI",
+    "SGP"
+   ],
+   "expected": {
+    "LABS": 60,
+    "USI": 25,
+    "SGP": 15
+   },
+   "actual": {
+    "LABS": 21.3,
+    "USI": 5.4,
+    "SGP": 3.3
+   },
+   "tol": 5,
+   "currency": "USD",
+   "agreement": "DOC-03",
+   "page": 3,
+   "buyin": 18.0,
+   "docs": [
+    {
+     "label": "Cost contribution arrangement",
+     "doc": "DOC-03",
+     "status": "available"
+    },
+    {
+     "label": "Buy-in valuation report",
+     "doc": null,
+     "status": "outdated",
+     "note": "Based on projections at signing; no update"
+    },
+    {
+     "label": "Contribution reconciliation 2026",
+     "doc": null,
+     "status": "missing"
+    }
+   ],
+   "history": [],
+   "invoices": []
+  },
+  {
+   "id": "F8",
+   "name": "Group management services",
+   "type": "Services (cost plus)",
+   "from": "HOLD",
+   "to": "RES",
+   "edges": [
+    [
+     "HOLD",
+     "RES"
+    ]
+   ],
+   "method": "costplus",
+   "unitLabel": "% mark-up on costs",
+   "rate": 5.0,
+   "range": [
+    3.0,
+    7.0
+   ],
+   "tol": 0.5,
+   "currency": "EUR",
+   "agreement": "DOC-13",
+   "page": 3,
+   "note": "Charged to all seven subsidiaries; Research Tramontane is shown as an example.",
+   "docs": [
+    {
+     "label": "Services agreement",
+     "doc": "DOC-13",
+     "status": "available"
+    },
+    {
+     "label": "Allocation key sheet 2026",
+     "doc": null,
+     "status": "available"
+    },
+    {
+     "label": "Benefit assessment per recipient",
+     "doc": null,
+     "status": "missing",
+     "note": "DOC-13 p.5: not documented"
+    }
+   ],
+   "history": [
+    {
+     "year": 2024,
+     "amount": 360000,
+     "implied": 5.0
+    },
+    {
+     "year": 2025,
+     "amount": 400000,
+     "implied": 5.0
+    }
+   ],
+   "invoices": [
+    {
+     "no": "INV-HQ-301",
+     "label": "Q1 management services",
+     "base": 106000,
+     "billed": 111300
+    },
+    {
+     "no": "INV-HQ-302",
+     "label": "Q2 management services",
+     "base": 107000,
+     "billed": 112350
+    },
+    {
+     "no": "INV-HQ-303",
+     "label": "Q3 management services",
+     "base": 108000,
+     "billed": 113400
+    }
+   ]
+  }
+ ],
+ "fixedChecks": {
+  "htvi": {
+   "asset": "Atlas-1",
+   "unit": "USD millions",
+   "projections": {
+    "revenue": [
+     80,
+     120,
+     150
+    ],
+    "profit": [
+     16,
+     24,
+     30
+    ]
+   },
+   "actuals": {
+    "revenue": [
+     112,
+     171
+    ],
+    "profit": [
+     29,
+     47
+    ]
+   },
+   "threshold": 20,
+   "source": "DOC-03 p.7-8"
+  }
+ },
+ "consolidatedRevenue": {
+  "2024": 780,
+  "2025": 1000,
+  "unit": "EUR millions",
+  "source": "DOC-11 p.2"
+ }
+}

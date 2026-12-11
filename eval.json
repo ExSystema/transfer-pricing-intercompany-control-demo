@@ -1,0 +1,55 @@
+{
+ "method": "Nine issues were placed on purpose in the documents (for example a rate below the range, a missing agreement, a routine entity that decides on the asset). The model run that produced the findings had access only to the documents, the prompts and the schemas, and did not see the list of issues. Six items that are fine were also placed in the documents, to measure false alarms.",
+ "seeded": 9,
+ "detected": 9,
+ "false_alarms": 0,
+ "quotes_verified": "45 of 45",
+ "rows": [
+  {
+   "title": "Research Tramontane GmbH (contract R&D) in practice decides and enhances Atlas, contradicting the control clause of DOC-02",
+   "found": true,
+   "matched": "F1: Munich team decides Atlas architecture, though contract says Paris controls"
+  },
+  {
+   "title": "Singapore owns the toolkit it funded (DOC-01 p.9), with no licence-back, while other regions ask to use it",
+   "found": true,
+   "matched": "F2: Singapore built and owns a toolkit, with no licence-back to the licensor"
+  },
+  {
+   "title": "Tramontane US Inc. is in the cost contribution arrangement at 25% with only 2 research FTE and no control over the roadmap",
+   "found": true,
+   "matched": "F5: Atlas-2 funders have little control over the roadmap (cites the 2 research FTE)"
+  },
+  {
+   "title": "Hard-to-value intangibles: outcomes exceed projections by more than 20% and the arrangement has no price adjustment clause",
+   "found": true,
+   "matched": "F3: Buy-in set on projections that differ from actual results; no adjustment clause"
+  },
+  {
+   "title": "Loan from the parent to Tramontane Compute at 4.1%, below the range of 5.0 to 6.4% and below the 6.1% of the external bank loan",
+   "found": true,
+   "matched": "F8: Intragroup loan rate and its credit basis need review (the rate against the range is computed by code)"
+  },
+  {
+   "title": "Services from Tramontane Compute to the French data centre invoiced (EUR 310,000) without written agreement",
+   "found": true,
+   "matched": "F10: Compute services to the French site are invoiced with no written agreement"
+  },
+  {
+   "title": "No rule to share the 35% third-party capacity revenue and costs with the site; the customer may not resell under DOC-04",
+   "found": true,
+   "matched": "F4: No written rule shares third-party data centre revenue with the site"
+  },
+  {
+   "title": "Board of the French data centre is the same two Compute managers (substance and place of decisions)",
+   "found": true,
+   "matched": "Raised inside F10 (as evidence and in the explanation), not as a separate finding"
+  },
+  {
+   "title": "Group management services: cost base includes shareholder-type costs (board, investor reporting, fundraising)",
+   "found": true,
+   "matched": "F9: Management services base includes board and fundraising costs; no benefit test"
+  }
+ ],
+ "notes": "Read with care: one run, on a small set written by the same person. One seeded issue (the board of the data centre) was found inside another finding, not alone. Three points raised were not seeded: F6 (two licences over Atlas for Singapore), F7 (contract minimum use of 85% against about 65% reported use) and F11 (patent owner not documented). They follow from the documents, and I classified them as valid review points. Prices against ranges are not judged by the model: the code does it."
+}

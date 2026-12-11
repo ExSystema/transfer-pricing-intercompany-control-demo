@@ -1,0 +1,61 @@
+{
+ "suggestions": [
+  {
+   "id": "q1",
+   "text": "Prepare an overview of the specificities for local public CbCR rules in the countries of activity of the group",
+   "kind": "static"
+  },
+  {
+   "id": "q2",
+   "text": "Which intercompany flows are outside the arm's length range or have no agreement?",
+   "kind": "computed"
+  },
+  {
+   "id": "q3",
+   "text": "Explain the hard-to-value intangibles exposure on the Atlas-1 buy-in",
+   "kind": "computed"
+  },
+  {
+   "id": "q4",
+   "text": "Summarise the DEMPE review findings for the Atlas platform",
+   "kind": "dempe"
+  },
+  {
+   "id": "q5",
+   "text": "What are the characterisation and pricing questions on the data centre capacity agreements?",
+   "kind": "static"
+  }
+ ],
+ "q1": {
+  "steps": [
+   "search_web: public country-by-country reporting EU directive 2021/2101 threshold, publication deadline, Australia",
+   "read: group consolidated revenue 2024 and 2025 (DOC-11 p.2)",
+   "compare (code): revenue against the EUR 750 million threshold"
+  ],
+  "sources": [
+   {
+    "t": "KPMG, EU public CbyC reporting, November 2026",
+    "u": "https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/10/eu-public-cbyc-november-2026.pdf"
+   },
+   {
+    "t": "Deloitte, EU public country-by-country reporting, June 2025",
+    "u": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2024/dttl-tax-public-country-by-country-reporting.pdf"
+   },
+   {
+    "t": "RSM Australia, understanding public CbCR regimes",
+    "u": "https://www.rsm.global/australia/insights/understanding-public-country-country-reporting-global-regime-local-twists"
+   },
+   {
+    "t": "KPMG, public CbC implementation tracker 2026",
+    "u": "https://kpmg.com/kpmg-us/content/dam/kpmg/taxnewsflash/pdf/2026/public-cbc-implementation-tracker.pdf"
+   }
+  ]
+ },
+ "q5": {
+  "steps": [
+   "read: DOC-04 (capacity agreement, France), DOC-09 (finance lead interview), DOC-06 (financing)",
+   "extract: price, take-or-pay, risk clauses, use restrictions, third-party use",
+   "list: questions for review (no external source retrieved)"
+  ]
+ }
+}
